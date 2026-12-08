@@ -1,0 +1,10 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+name: TWIoTeXProto
+protos:
+- TW_IoTeX_Proto_Transfer
+- TW_IoTeX_Proto_Staking
+- TW_IoTeX_Proto_ContractCall
+- TW_IoTeX_Proto_SigningInput
+- TW_IoTeX_Proto_SigningOutput
+- TW_IoTeX_Proto_ActionCore
+- TW_IoTeX_Proto_Action

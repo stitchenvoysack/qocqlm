@@ -1,0 +1,7 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+name: TWDecredProto
+protos:
+- TW_Decred_Proto_Transaction
+- TW_Decred_Proto_TransactionInput
+- TW_Decred_Proto_TransactionOutput
+- TW_Decred_Proto_SigningOutput

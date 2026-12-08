@@ -1,0 +1,5 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+name: TWAionProto
+protos:
+- TW_Aion_Proto_SigningInput
+- TW_Aion_Proto_SigningOutput

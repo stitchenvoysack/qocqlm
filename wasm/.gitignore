@@ -1,0 +1,7 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+dist/
+generated/
+wallet-core.d.ts
+lib/wallet-core.js
+lib/wallet-core.d.ts
+lib/wallet-core.wasm

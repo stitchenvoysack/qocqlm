@@ -1,0 +1,7 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+name: TWEthereumProto
+protos:
+- TW_Ethereum_Proto_Transaction
+- TW_Ethereum_Proto_UserOperation
+- TW_Ethereum_Proto_SigningInput
+- TW_Ethereum_Proto_SigningOutput

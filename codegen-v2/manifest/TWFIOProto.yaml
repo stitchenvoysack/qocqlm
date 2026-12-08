@@ -1,0 +1,9 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+name: TWFIOProto
+protos:
+- TW_FIO_Proto_PublicAddress
+- TW_FIO_Proto_NewFundsContent
+- TW_FIO_Proto_Action
+- TW_FIO_Proto_ChainParams
+- TW_FIO_Proto_SigningInput
+- TW_FIO_Proto_SigningOutput

@@ -1,0 +1,12 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+name: TWSS58AddressType
+enums:
+- name: TWSS58AddressType
+  is_public: true
+  value_type:
+    variant: u_int8_t
+  variants:
+  - name: polkadot
+    value: 0
+  - name: kusama
+    value: 2

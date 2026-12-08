@@ -1,0 +1,4 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+name: TWTransactionCompilerProto
+protos:
+- TW_TxCompiler_Proto_PreSigningOutput

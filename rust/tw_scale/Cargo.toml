@@ -1,0 +1,9 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+[package]
+name = "tw_scale"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tw_hash = { path = "../tw_hash" }
+tw_number = { path = "../tw_number" }

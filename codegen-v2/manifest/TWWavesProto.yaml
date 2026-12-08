@@ -1,0 +1,8 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+name: TWWavesProto
+protos:
+- TW_Waves_Proto_TransferMessage
+- TW_Waves_Proto_LeaseMessage
+- TW_Waves_Proto_CancelLeaseMessage
+- TW_Waves_Proto_SigningInput
+- TW_Waves_Proto_SigningOutput

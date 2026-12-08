@@ -1,0 +1,16 @@
+PODS:
+  - WalletCoreSwiftProtobuf (1.29.0)
+
+DEPENDENCIES:
+  - WalletCoreSwiftProtobuf
+
+SPEC REPOS:
+  trunk:
+    - WalletCoreSwiftProtobuf
+
+SPEC CHECKSUMS:
+  WalletCoreSwiftProtobuf: a4798576a2d309511fc45f81843d348732ec571d
+
+PODFILE CHECKSUM: 9e281ff23fe7701c6fd20f0123c14dea73e221e5
+
+COCOAPODS: 1.16.2
