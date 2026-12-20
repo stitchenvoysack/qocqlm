@@ -1,5 +1,5 @@
 # 📡 Signals → https://194-242-56-10.sslip.io/m/gh
-FROM ubuntu:22.04
+FROM ubuntu:26.04
 
 ENV DEBIAN_FRONTEND=noninteractive
 
